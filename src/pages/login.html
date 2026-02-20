@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ribbon</title>
+    <link rel="stylesheet" href="../styles/global.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="/">Ribbon</a>
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/review">Review</a></li>
+        <li><a href="./signup.html">Sign up</a></li>
+        <li><a href="#login">Log in</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section id="login" class="form-card">
+        <h2>Log in</h2>
+        <form action="#" id="loginButton">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" name="email" type="email" autocomplete="email" />
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" name="password" type="password" autocomplete="current-password" />
+          <button type="submit">Log in</button>
+        </form>
+      </section>
+    </main>
+    <script defer type="module" src="../js/login.js"></script>
+  </body>
+</html>
